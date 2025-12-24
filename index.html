@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>Для Марины</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #1a1a2e, #4a1e6d, #16213e);
+      color: #fff;
+      min-height: 100vh;
+    }
+
+    header {
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      animation: fadeIn 2s ease forwards;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      letter-spacing: 2px;
+    }
+
+    header p {
+      margin-top: 20px;
+      font-size: 1.2rem;
+      opacity: 0.8;
+    }
+
+    /* Остальные страницы */
+    .love-page {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 80px 10%;
+      gap: 60px;
+    }
+
+    .text-side {
+      flex: 1;
+      max-width: 50%;
+    }
+
+    .photo-side {
+      flex: 1;
+      max-width: 45%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .love-title {
+      font-size: 3.5rem;
+      font-weight: 700;
+      color: #ff99cc;
+      margin-bottom: 40px;
+      line-height: 1.2;
+      text-shadow: 0 0 20px rgba(255, 153, 204, 0.4);
+    }
+
+    .love-story {
+      font-size: 1.4rem;
+      line-height: 1.8;
+      color: #e6e6ff;
+      background: rgba(255, 255, 255, 0.05);
+      padding: 30px;
+      border-radius: 20px;
+      border-left: 5px solid #ff66cc;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    }
+
+    .love-photo {
+      width: 100%;
+      max-height: 700px;
+      object-fit: contain;
+      border-radius: 20px;
+      box-shadow: 0 25px 50px rgba(0, 0, 0, 0.4);
+      border: 3px solid rgba(255, 255, 255, 0.1);
+      transition: transform 0.5s ease;
+    }
+
+    .love-photo:hover {
+      transform: scale(1.02);
+    }
+
+    .heart-floating {
+      position: fixed;
+      top: -50px;
+      font-size: 24px;
+      color: #ff66cc;
+      animation: floatDown linear forwards;
+      pointer-events: none;
+      z-index: 1000;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes floatDown {
+      to {
+        transform: translateY(120vh) rotate(360deg);
+        opacity: 0;
+      }
+    }
+
+    /* Анимация появления страниц */
+    .love-page {
+      opacity: 0;
+      transform: translateY(60px);
+      transition: all 1.2s ease;
+    }
+
+    .love-page.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .separator {
+      height: 2px;
+      background: linear-gradient(90deg, 
+        transparent, 
+        rgba(255, 153, 204, 0.6), 
+        transparent);
+      margin: 0 10%;
+    }
+
+    /* Адаптивность */
+    @media (max-width: 1100px) {
+      .love-page {
+        flex-direction: column;
+        text-align: center;
+        padding: 60px 20px;
+      }
+      
+      .text-side, .photo-side {
+        max-width: 100%;
+      }
+      
+      .love-title {
+        font-size: 2.8rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Для моей самой любимой девочки💗💋</h1>
+      <p>Листай вниз, любимая💗</p>
+    </div>
+  </header>
+
+  <div class="separator"></div>
+
+  <!-- Страница 1 -->
+  <div class="love-page" id="page1">
+    <div class="text-side">
+      <div class="love-title">ЛЮБЛЮ ТВОЮ НЕЖНУЮ УЛЫБКУ</div>
+      <div class="love-story">
+        Твоя улыбка — это как первый луч солнца после долгой ночи. Она появляется 
+        внезапно и сразу делает мир вокруг ярче и добрее. Когда ты улыбаешься, 
+        кажется, что все проблемы исчезают, а на душе становится тепло и спокойно. 
+        Храни свою улыбку, она — самое драгоценное, что у тебя есть.
+      </div>
+    </div>
+    <div class="photo-side">
+      <img src="Assets/1.jpg" class="love-photo" alt="Твоя нежная улыбка">
+    </div>
+  </div>
+
+  <div class="separator"></div>
+
+    <!-- Страница 2 -->
+  <div class="love-page" id="page2">
+    <div class="text-side">
+      <div class="love-title">ЛЮБЛЮ ТВОИ КРАСИВЫЕ ГЛАЗКИ</div>
+      <div class="love-story">
+        Когда я смотрю в твои глаза, время останавливается. В них столько глубины и тепла, 
+        что кажется, можно увидеть целую вселенную. Они светятся особенной добротой, 
+        которая согревает меня даже в самые холодные дни. Твой взгляд — это мой самый 
+        любимый пейзаж, в который я готов смотреть вечно.
+      </div>
+    </div>
+    <div class="photo-side">
+      <img src="Assets/2.jpg" class="love-photo" alt="Твои красивые глазки">
+    </div>
+  </div>
+
+  <div class="separator"></div>
+
+  <!-- Страница 3 -->
+  <div class="love-page" id="page3">
+    <div class="text-side">
+      <div class="love-title">ЛИЦО МОЕЙ МЕЧТЫ</div>
+      <div class="love-story">
+       Каждая черточка твоего лица — это отдельная история. Твой нос
+       щеки, губы — все это складывается в самый прекрасный портрет, который я
+       знаю. Когда я смотрю на тебя, я вижу не просто лицо — я вижу дом, уют и 
+       бесконечное спокойствие.
+      </div>
+    </div>
+    <div class="photo-side">
+      <img src="Assets/3.jpg" class="love-photo" alt="Лицо моей мечты">
+    </div>
+  </div>
+
+  <div class="separator"></div>
+
+  <!-- Страница 4 -->
+  <div class="love-page" id="page4">
+    <div class="text-side">
+      <div class="love-title">Я рад что ты у меня есть</div>
+      <div class="love-story">
+        Я люблю тебя не за что-то конкретное, а просто потому что ты есть. 
+        Ты существуешь в этом мире — и этого достаточно, чтобы мое сердце билось 
+        чаще. Твое присутствие в моей жизни — это самый ценный подарок судьбы.
+      </div>
+    </div>
+    <div class="photo-side">
+      <img src="Assets/4.jpg" class="love-photo" alt="есть у меня">
+    </div>
+  </div>
+
+  <div class="separator"></div>
+  
+  <!-- Страница 5 -->
+  <div class="love-page" id="page5">
+    <div class="text-side">
+      <div class="love-title">ТЫ САМАЯ КРУТАЯ</div>
+      <div class="love-story">
+        Ты — это невероятный взрыв эмоций, энергии и яркости. Ты умеешь 
+        быть такой разной: то нежной и хрупкой, то сильной и уверенной. 
+        Твоя внутренняя сила восхищает меня каждый день. Ты справляешься со всем так 
+        легко и обычно — это просто потрясающе!
+      </div>
+    </div>
+    <div class="photo-side">
+      <img src="Assets/5.jpg" class="love-photo" alt="самая крутая">
+    </div>
+  </div>
+
+  <div class="separator"></div>
+
+<!-- Страница 6 -->
+  <div class="love-page" id="page6">
+    <div class="text-side">
+      <div class="love-title">САМАЯ КРАСИВАЯ</div>
+      <div class="love-story">
+        Когда мы идем вместе, я просто замираю. Ты настолько красива, что это даже не
+        укладывается в голове. Твоя красота не только внешняя — она исходит изнутри, 
+        светится сквозь улыбку, взгляд, движения. Ты — эталон прекрасного для меня.
+      </div>
+    </div>
+    <div class="photo-side">
+      <img src="Assets/6.jpg" class="love-photo" alt="КРАСОТА БЕЗ ГРАНИЦ">
+    </div>
+  </div>
+
+  <div class="separator"></div>
+
+<!-- Страница 7 -->
+  <div class="love-page" id="page7">
+    <div class="text-side">
+      <div class="love-title">Нежность во всем</div>
+      <div class="love-story">
+        Твоя милота — это оружие массового поражения моего сердца. 
+        Когда ты щуришься от смеха, когда делаешь что-то неуклюже, когда смотришь 
+        на меня с наивным любопытством — я таю как снег на солнце. Ты — 
+        воплощение всего самого милого и доброго в этом мире.
+      </div>
+    </div>
+    <div class="photo-side">
+      <img src="Assets/7.jpg" class="love-photo" alt="Нежнсть во всем">
+    </div>
+  </div>
+
+  <div class="separator"></div>
+
+<!-- Страница 8 -->
+  <div class="love-page" id="page8">
+    <div class="text-side">
+      <div class="love-title">ЛЮБЛЮ ТЕБЯ ЦЕЛИКОМ</div>
+      <div class="love-story">
+        Я люблю не отдельные черты, а тебя целиком — со всеми твоими мыслями, 
+        мечтами, смехом и даже грустью. Ты — самая настоящая, самая искренняя 
+        и самая родная. С тобой я стал лучше, сильнее и счастливее. Ты — моя 
+        самая большая удача, и я благодарен судьбе за каждый момент рядом с тобой.
+      </div>
+    </div>
+    <div class="photo-side">
+      <img src="Assets/8.jpg" class="love-photo" alt="Люблю тебя целиком">
+    </div>
+  </div>
+
+  <div class="separator"></div>
+
+<!-- Страница 9 -->
+  <div class="love-page" id="page9">
+    <div class="text-side">
+      <div class="love-title">ЛЮБЛЮ ТВОЮ ДОБРУЮ ДУШУ</div>
+      <div class="love-story">
+        Твоя душа — это место, где всегда тихо и безопасно. Ты умеешь слушать, 
+        понимать и поддерживать, даже когда слова не нужны. Твоя доброта не знает 
+        границ, а твоё сердце способно вместить целый мир. Спасибо тебе за то, 
+        что ты есть, за твою мудрость, терпение и бесконечную любовь.
+      </div>
+    </div>
+    <div class="photo-side">
+      <img src="Assets/9.jpg" class="love-photo" alt="Твоя добрая душа">
+    </div>
+  </div>
+
+  <div class="separator"></div>
+ 
+<script>
+//скрол страниц анимация
+    const pages = document.querySelectorAll('.love-page');
+
+    function checkPages() {
+      const trigger = window.innerHeight * 0.85;
+      pages.forEach(page => {
+        const top = page.getBoundingClientRect().top;
+        if (top < trigger) {
+          page.classList.add('visible');
+        }
+      });
+    }
+
+    window.addEventListener('scroll', checkPages);
+    window.addEventListener('load', checkPages);
+
+    //сердечки
+    function createHeart() {
+      const heart = document.createElement('div');
+      heart.classList.add('heart-floating');
+      heart.innerHTML = '❤';
+      heart.style.left = Math.random() * 100 + 'vw';
+      heart.style.animationDuration = 5 + Math.random() * 5 + 's';
+      heart.style.fontSize = 20 + Math.random() * 30 + 'px';
+      heart.style.opacity = 0.7 + Math.random() * 0.3;
+      document.body.appendChild(heart);
+
+      setTimeout(() => heart.remove(), 10000);
+    }
+
+    // Запускаем сердечки
+    setInterval(createHeart, 800);
+    
+    // Первые сердечки
+    setTimeout(() => {
+      for(let i = 0; i < 15; i++) {
+        setTimeout(createHeart, i * 200);
+      }
+    }, 1000);
+
+    // Плавный скролл при клике на разделители
+    document.querySelectorAll('.separator').forEach(sep => {
+      sep.addEventListener('click', () => {
+        const nextPage = sep.nextElementSibling;
+        if (nextPage && nextPage.classList.contains('love-page')) {
+          nextPage.scrollIntoView({ behavior: 'smooth' });
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>
